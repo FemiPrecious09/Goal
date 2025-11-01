@@ -1,0 +1,126 @@
+.section2{
+ flex: 1;
+ margin: 30px;
+}
+.header{
+ margin-left:10px;
+ font-size: 2rem;
+ color:  var(--sidebar-color);
+}
+.input-data{
+ display: flex;
+ margin-top: 150px;
+ justify-content: center;
+ position: relative;
+}
+.input{
+ outline: 0;
+ border: 0;
+ border-bottom-left-radius: 8px;
+ border-top-left-radius: 8px;
+ padding: 20px;
+ width: 200px;
+ box-shadow: var(--input-shadow);
+}
+.date{
+ outline: 0;
+ border: 0;
+ vertical-align:top;
+ width: 95px;
+}
+.error{
+ display: none;
+ position: absolute;
+ top: -50px;
+ color:  var(--sidebar-color);
+ background-color: red;
+ left: 35%;
+ padding: 10px;
+ border-radius: 8px;
+}
+.add-btn{
+ outline: 0;
+ border: 0;
+ border-bottom-right-radius: 8px;
+ border-top-right-radius: 8px;
+ padding: 20px;
+ cursor: pointer;
+ background-color:var(--btn-background);
+ color:  var(--sidebar-color);
+ box-shadow: var(--input-shadow);
+}
+.table{
+ display: flex;
+ flex-direction: column;
+ margin: 30px 130px;
+ border: 1px solid  var(--sidebar-color);
+ height: 200px;
+}
+.thead{
+ display: grid;
+ grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+ font-size: 23px;
+ text-align: center;
+ color:  var(--sidebar-color);
+ border: none;
+ font-weight: 600;
+}
+.tasks{
+ display: grid;
+ grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+ font-size: 18px;
+ text-align: center;
+ color:  var(--sidebar-color);
+ border: none;
+}
+.tasks select{
+ cursor: pointer;
+ outline: 0;
+ width: 43px;
+ padding-block: 5px;
+ border-radius: 7px;
+}
+.tasks div, .thead div{
+ border: 1px solid  var(--sidebar-color);
+ padding: 10px;
+}
+.tbody{
+ margin: auto;
+ color:  var(--sidebar-color);
+ font-size: 30px;
+}
+blockquote{
+ color:  var(--sidebar-color);
+ margin-left: 35%;
+ margin-block: 100px;
+ font-size: 30px;
+}
+.edit-btn,.del-btn{
+ padding: 10px;
+ border-radius: 8px;
+ border: none;
+ cursor: pointer;
+}
+.edit-btn{
+ color:  var(--sidebar-color);
+ background: orange;
+}
+.del-btn{
+  color:  var(--sidebar-color);
+ background: red;
+}
+.input-flex{
+  display: grid;
+  grid-template-columns: 25px 1fr;
+}
+.input-flex span{
+  margin-top: 10px;
+}
+.action-flex{
+ display: flex;
+ justify-content: space-between;
+}
+.check{
+ margin-top: 4px;
+ margin-left: 10px;
+}

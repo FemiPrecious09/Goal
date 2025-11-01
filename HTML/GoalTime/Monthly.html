@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/CSS/GoalTime/LongTerm.css"/>
+  <link rel="stylesheet" href="/CSS/General/general.css"/>
+  <link rel="stylesheet" href="/CSS/General/sidebar.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="shortcut icon" href="" type="image/x-icon">
+  <title>Monthly</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="nav-contain">
+    <nav class="sidebar">
+      <div class="topbar">
+        <div class="title">
+          GAAL
+        </div>
+        <!--     <i class="fa-solid fa-bars menu"></i> -->
+      </div>
+      <ul>
+        <li class="stack"><i class="fa-solid fa-house"></i><a href="/">Home</a></li>
+        <li class="stack"><i class="fa-solid fa-gauge-high"></i><a href="/HTML/dashboard.html">Dashboard</a></li>
+        <li class="stack goalTime"><i class="fa-solid fa-business-time"></i>Goal Time</li>
+        <ul class="visible">
+          <li><a href="/HTML/GoalTime/LongTerm.html" class="time">Long term</a></li>
+          <li><a href="/HTML/GoalTime/Monthly.html" class="time">Monthly</a></li> 
+          <li><a href="/HTML/GoalTime/weekly.html" class="time">Weekly</a></li>
+          <li><a href="/HTML/GoalTime/daily.html" class="time">Daily</a></li>
+        </ul>
+        <li class="stack"><i class="fa-regular fa-envelope"></i><a href="/HTML/messages.html">Messages</a></li>
+        <li class="stack"><i class="fa-solid fa-bell"></i><a href="/HTML/notifications.html">Notifications</a></li>
+        <li class="stack"><i class="fa-solid fa-gears"></i><a href="/HTML/settings.html">Settings</a></li>
+        <li class="stack"><i class="fa-solid fa-address-card"></i><a href="/HTML/about.html">About</a></li>
+      </ul>
+      <div class="foot">
+        <i class="fa-solid fa-moon"></i>
+        <div class="sidebar-toggle">
+          <div class="switch" data-action="light-mode"></div>
+        </div>
+        <i class="fa-solid fa-sun"></i>
+      </div>
+    </nav>
+  </div>
+ <div class="section2">
+    <div class="header">Monthly</div>
+    <div>
+      <div class="input-data">
+        <input type="text" placeholder="add ur LongTerm Goal here..." class="input">
+        <input type="date" class="date">
+        <button class="add-btn">Add</button>
+      </div>
+      <blockquote><i>"It's never too late to start"</i></blockquote>
+      <div class="table">
+        <div class="thead">
+          <div>Tasks</div>
+          <div>Created</div>
+          <div>Deadline</div>
+          <div>Task Type</div>
+          <div>Status</div>
+          <div>Action</div>
+        </div>
+         <div class="tbody">
+          No Tasks Created yet...
+        </div> 
+        <div class="tasks"></div>       
+      </div>
+    </div>  
+  </div>
+</body>
+<script type="module" src="/JS/script.js"></script>
+<script src="/JS/GoalTime/monthly.js"></script>
+</html>

@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/CSS/settings.css"/>
+  <link rel="stylesheet" href="/CSS/General/general.css"/>
+  <link rel="stylesheet" href="/CSS/General/sidebar.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="shortcut icon" href="" type="image/x-icon">
+  <title>Settings</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="nav-contain">
+    <nav class="sidebar">
+  <div class="topbar">
+    <div class="title">
+      GAAL
+    </div>
+<!--     <i class="fa-solid fa-bars menu"></i> -->
+  </div>
+      <ul>
+        <li class="stack"><i class="fa-solid fa-house"></i><a href="/">Home</a></li>
+        <li class="stack"><i class="fa-solid fa-gauge-high"></i><a href="/HTML/dashboard.html">Dashboard</a></li>
+        <li class="stack goalTime"><i class="fa-solid fa-business-time"></i>Goal Time</li>
+        <ul class="visible">
+          <li><a href="/HTML/GoalTime/LongTerm.html" class="time">Long term</a></li>
+          <li><a href="/HTML/GoalTime/Monthly.html" class="time">Monthly</a></li> 
+          <li><a href="/HTML/GoalTime/weekly.html" class="time">Weekly</a></li>
+          <li><a href="/HTML/GoalTime/daily.html" class="time">Daily</a></li>
+        </ul>
+        <li class="stack"><i class="fa-regular fa-envelope"></i><a href="/HTML/messages.html">Messages</a></li>
+        <li class="stack"><i class="fa-solid fa-bell"></i><a href="/HTML/notifications.html">Notifications</a></li>
+        <li class="stack"><i class="fa-solid fa-gears"></i><a href="/HTML/settings.html">Settings</a></li>
+        <li class="stack"><i class="fa-solid fa-address-card"></i><a href="/HTML/about.html">About</a></li>
+      </ul>
+  <div class="foot">
+    <i class="fa-solid fa-moon"></i> 
+    <div class="sidebar-toggle toggle">
+        <div class="switch" data-action="light-mode"></div>
+    </div>
+    <i class="fa-solid fa-sun"></i>
+  </div>
+ </nav>
+  </div>
+ <div class="body-section">
+  <div class="dash">Settings</div>
+  <div class="settings">
+    <div class="reminder">
+     <div class="head">Reminder</div>
+     <div class="flex">
+      <div>Enable goal reminder</div>
+      <div class="toggle">
+        <div class="switch" data-action="reminder"></div>
+      </div>
+     </div>
+     <div class="flex">
+      Notify me before deadline
+      <div class="flex2">
+        <input type="number" id="duration" min="1" max="15" value="1">
+        <select name="" id="" class="hr-day">
+          <option value="hours">Hours</option>
+          <option value="days">Days</option>
+        </select>
+      </div>
+    </div>
+    </div>
+    <div class="preferences">
+     <div class="head">Preferences</div>
+     <div class="flex">
+        <div>Default view</div>
+      <select name="" id="">
+        <option value="">Daily</option>
+        <option value="">Weekly</option>
+        <option value="">Yearly</option>
+        <option value="">Long-Term</option>
+      </select>
+    </div>
+     <div class="flex">
+      <div>Auto save tasks</div>
+      <div class="toggle">
+        <div class="switch" data-action="auto-save"></div>
+      </div>
+     </div>
+     <div class="flex">
+      <div>Enable motivational messages</div>
+      <div class="toggle">
+        <div class="switch" data-action="messages"></div>
+      </div>
+     </div>
+     <div class="language">
+      <div>Language</div>
+      <select name="" id="">
+       <option value="">Eng</option>
+      </select>
+     </div>
+    </div>
+    <div class="data-privacy">
+     <div class="head">Data and Privacy</div>
+     <div class="flex">
+      Export your goals and progress
+      <button>Export</button>
+    </div>
+     <div class="flex">
+      Clear history or completed goals
+      <button>Clear</button>
+    </div>
+    </div>
+    <div class="not-settings">
+     <div class="head">Notification Settings</div>
+      <div class="flex">
+       <div>Push Notifications</div>
+       <div class="toggle">
+        <div class="switch" data-action="notifications"></div>
+       </div>
+      </div>
+      <div class="flex">
+       <div>Show on lock screen</div>
+       <div class="toggle">
+        <div class="switch" data-action="lock-screen"></div>
+       </div>
+      </div>
+    </div>
+  </div>
+ </div>
+</body>
+<script type="module" src="/JS/script.js"></script>
+<script type="module" src="/JS/firebase.js"></script>
+</html>

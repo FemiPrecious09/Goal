@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+:root{
+ --bg-gradient:linear-gradient(to right,#2a2a35, #09192cfb);
+ --sidebar-color:#f0f0f0;
+ --color: white;
+ --border-color: wheat;
+ --hover: black;
+ --input-shadow : 2px 5px 8px rgb(13, 17, 39) , -3px 3px 9px rgb(17, 17, 17);
+ --btn-background:  rgba(45, 65, 129, 0.301);
+}
+body.light-mode{
+ --bg-gradient : linear-gradient(to right,#e9ecf4, #cdd9f0);
+ --sidebar-color:#000000;
+ --color: black;
+ --border-color: rgb(105, 88, 56);
+ --hover: rgb(212, 232, 243);
+ --input-shadow : 2px 5px 8px rgb(191, 195, 221) , -3px 3px 4px rgb(182, 176, 176);
+  --btn-background:  rgba(35, 63, 155, 0.76);
+}
+body{
+ min-height: 100vh;
+ background: var(--bg-gradient);
+ display: flex;
+ color: var(--color);
+}
